@@ -35,14 +35,30 @@ TUAPEDIA mengikuti petualangan Aslan yang, melalui cara seorang anak kecil meman
 **English:**
 TUAPEDIA follows Aslan's adventures as he invites viewers to discover and learn new things through a young child's perspective, without being preachy.
 
-### Dunia/lokasi utama — Keputusan pengembangan
-**Status:** Konsep dasar desa dan empat elemen lingkungan telah disetujui; rincian desain dunia masih dalam pengembangan.
+### Dunia/lokasi utama — Patokan yang disetujui
+**Status:** Nama desa dan konsep dasar tata letak telah disetujui. Detail dunia lainnya masih dapat dikembangkan.
 
 **Bahasa Indonesia:**
-Cerita TUAPEDIA berlatar di sebuah desa fiktif di Indonesia. Ciri lingkungan wajib desa ini adalah sungai, gunung, sawah, dan pasar kecil. Keempat elemen tersebut menjadi bagian konsisten dari dunia TUAPEDIA. Nama desa, bentuk geografis yang lebih spesifik, tata letak, arsitektur, serta detail kehidupan masyarakat belum ditentukan.
+Cerita TUAPEDIA memiliki latar utama di **Desa Muara Dua**, sebuah desa fiktif di Indonesia. Patokan lingkungan dan tata letak yang disetujui:
+- Sungai menjadi batas desa.
+- Gunung terlihat jauh di horizon.
+- Sawah berada dekat area perkampungan.
+- Pasar kecil berada di jalan desa.
+- Rumah-rumah penduduk bergaya sederhana.
+- Sebuah jembatan kecil dari beton menjadi penanda desa; Aslan melewatinya sebagai bagian dari aktivitas sehari-hari.
+
+Desa Muara Dua adalah latar utama yang menjadi acuan kesinambungan dunia. Setiap episode tetap boleh menggunakan lokasi lain sesuai kebutuhan cerita; episode tidak wajib berlangsung di desa ini. Patokan ini tidak membatasi pengembangan lokasi baru untuk episode mendatang.
 
 **English:**
-TUAPEDIA is set in a fictional village in Indonesia. Its required environmental features are a river, mountains, rice fields, and a small market. These four elements are recurring parts of the TUAPEDIA world. The village name, more specific geography, layout, architecture, and details of community life have not yet been defined.
+TUAPEDIA's main setting is **Desa Muara Dua**, a fictional village in Indonesia. Its approved environmental and layout guidelines are:
+- A river forms the village boundary.
+- Mountains appear far away on the horizon.
+- Rice fields are close to the residential area.
+- A small market stands along the village road.
+- The houses are simple in style.
+- A small concrete bridge serves as a village landmark; Aslan crosses it as part of his everyday routine.
+
+Desa Muara Dua is the main setting and continuity reference for the world. Individual episodes may use other locations when the story calls for them; episodes do not have to take place in this village. These guidelines do not restrict the creation of new locations for future episodes.
 
 ### Keputusan cerita yang masih TBD
 **Tema dan nilai cerita:** TBD  
