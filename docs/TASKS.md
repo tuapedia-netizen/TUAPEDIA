@@ -22,7 +22,7 @@ Status: [ ] Belum dikerjakan · [~] Sedang dikerjakan · [x] Selesai
 - [ ] Menyimpan tautan/lokasi aset master.
 
 ## Dunia dan cerita
-- [ ] Menetapkan dunia/lokasi utama.
+- [~] Menentukan dunia/lokasi utama — latar umum berupa desa di Indonesia sudah disepakati; nama desa, wilayah, dan detail lingkungannya masih TBD.
 - [ ] Menetapkan karakter pendukung.
 - [ ] Menyusun panduan kontinuitas cerita.
 - [ ] Mengembangkan ide episode pertama.
