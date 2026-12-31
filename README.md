@@ -8,6 +8,21 @@ TUAPEDIA adalah proyek pengembangan serial animasi 3D dengan tokoh utama Aslan.
 - Identitas visual Aslan mengacu pada foto referensi yang diberikan pemilik proyek.
 - Jaket kuning merupakan salah satu ciri pakaian Aslan yang telah ditetapkan.
 - Konsistensi karakter, aset, lingkungan, pencahayaan, dan kualitas visual harus dijaga di seluruh episode.
+- **Semua materi produksi harus tersedia dalam bahasa Inggris dan Indonesia.**
+
+## Production Assistant
+Aplikasi pembuat instruksi produksi untuk Claude tersedia di `tools/production-assistant/`.
+- Antarmuka berbahasa Indonesia.
+- Keluaran prompt: English, Indonesia, atau bilingual.
+- Dapat menyalin prompt atau menyimpan sebagai berkas teks.
+- Versi awal berjalan di browser dan tidak memerlukan API key.
+- Aplikasi tidak mengirim prompt langsung ke Claude; pengguna menyalinnya secara manual.
+
+### Deploy dengan GitHub Pages
+1. Buka **Settings → Pages** pada repository.
+2. Pada **Build and deployment → Source**, pilih **GitHub Actions**.
+3. Pastikan workflow **Deploy TUAPEDIA Production Assistant** berjalan pada tab **Actions**.
+4. Setelah berhasil, alamat aplikasi akan tampil di **Settings → Pages** atau ringkasan deployment workflow.
 
 ## Dokumen proyek
 - [Project Bible](docs/PROJECT_BIBLE.md): ringkasan visi dan aturan dasar proyek.
