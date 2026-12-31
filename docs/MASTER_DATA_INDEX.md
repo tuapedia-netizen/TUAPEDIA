@@ -22,7 +22,13 @@ Jika konflik belum dapat diselesaikan dengan aturan ini, hentikan keputusan terk
 - Pakaian final Aslan: jas hitam.
 - Identitas visual Aslan: mengikuti foto referensi pemilik proyek dan aset yang disetujui.
 - Standar visual semua karakter, properti, objek, lingkungan, material, dan pencahayaan: cinematic semi-realistic 3D animation.
-- Semua materi produksi wajib tersedia dalam bahasa Inggris dan Indonesia.
+- Premis serial: draft awal bilingual telah dicatat di Project Bible dan belum dikunci sebagai premis final.
+- Tema: gabungan pengetahuan umum dan sains dengan pembelajaran kehidupan sehari-hari serta nilai moral.
+- Nilai utama: berani mencoba dan belajar dari proses; peduli terhadap orang lain.
+- Target penonton: semua kalangan/lintas usia; cerita harus mudah dipahami anak-anak dan tetap bermakna bagi penonton dewasa.
+- Dunia utama: Desa Muara Dua, desa fiktif di Indonesia; sungai menjadi batas desa, gunung berada jauh di horizon, sawah dekat perkampungan, pasar kecil di jalan desa, rumah sederhana, dan jembatan beton kecil sebagai penanda desa. Episode boleh memakai lokasi lain.
+- Target durasi episode: 5–8 menit sebagai pedoman fleksibel, bukan batas kaku.
+- Semua materi produksi yang disetujui wajib tersedia dalam bahasa Inggris dan Indonesia.
 
 Jangan menyimpulkan detail wajah, rambut, proporsi, detail jas, sepatu, aksesori, atau palet warna yang belum divalidasi dari referensi.
 
