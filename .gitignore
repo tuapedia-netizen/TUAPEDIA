@@ -1,14 +1,18 @@
-# Blender backup and temporary files
+# Blender project files: keep binaries out of Git by default.
+# Use Git LFS deliberately if a project file must be versioned in this repository.
+*.blend
 *.blend1
 *.blend2
 *.blend@
 *.tmp
 
-# Render outputs and caches (store outside Git when possible)
+# Render outputs and caches
 /renders/
 /cache/
 /simulation_cache/
 /temp/
+/assets/**/cache/
+/assets/**/renders/
 
 # Operating system files
 .DS_Store
