@@ -15,6 +15,10 @@ Status: [ ] Belum dikerjakan · [~] Sedang dikerjakan · [x] Selesai
 - [ ] Menentukan format struktur episode.
 - [x] Menetapkan kebijakan materi produksi bilingual Inggris dan Indonesia.
 
+## Audit dokumentasi karakter dan aset
+- [x] Memeriksa konsistensi Character Bible, Asset Registry, Project Bible, README, dan folder aset Aslan; tidak ditemukan konflik keputusan desain.
+- [ ] Memeriksa file model Blender, model sheet, dan expression sheet Aslan secara langsung; belum dapat diverifikasi dari isi repository saat ini.
+
 ## Karakter Aslan
 - [ ] Memeriksa ulang foto referensi dan aset Aslan yang sudah ada.
 - [ ] Menetapkan model sheet final.
