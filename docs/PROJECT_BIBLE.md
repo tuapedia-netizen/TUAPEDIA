@@ -35,8 +35,16 @@ TUAPEDIA mengikuti petualangan Aslan yang, melalui cara seorang anak kecil meman
 **English:**
 TUAPEDIA follows Aslan's adventures as he invites viewers to discover and learn new things through a young child's perspective, without being preachy.
 
+### Dunia/lokasi utama — Keputusan awal
+**Status:** Arah latar disetujui secara umum; detail lokasi masih perlu dikembangkan.
+
+**Bahasa Indonesia:**
+Cerita TUAPEDIA berlatar di sebuah desa di Indonesia. Nama desa, wilayah geografis, karakter lingkungan, dan detail kehidupan masyarakat desa belum ditentukan.
+
+**English:**
+TUAPEDIA is set in a village in Indonesia. The village name, geographical region, environmental characteristics, and details of village life have not yet been defined.
+
 ### Keputusan cerita yang masih TBD
-**Dunia/lokasi utama:** TBD  
 **Tema dan nilai cerita:** TBD  
 **Target penonton:** TBD  
 **Durasi episode:** TBD  
