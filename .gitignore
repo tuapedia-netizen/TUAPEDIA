@@ -1,0 +1,20 @@
+# Blender backup and temporary files
+*.blend1
+*.blend2
+*.blend@
+*.tmp
+
+# Render outputs and caches (store outside Git when possible)
+/renders/
+/cache/
+/simulation_cache/
+/temp/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Secrets and local environment
+.env
+.env.*
+!.env.example
