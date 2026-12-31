@@ -6,16 +6,18 @@ Status: [ ] Belum dikerjakan · [~] Sedang dikerjakan · [x] Selesai
 - [x] Membuat repository documentation awal.
 - [x] Menetapkan standar visual cinematic semi-realistic 3D.
 - [x] Mencatat Aslan sebagai tokoh utama berusia 5 tahun.
+- [x] Menetapkan pakaian final Aslan sebagai jas hitam dan menyelaraskan acuan dokumen.
+- [x] Membuat peta Master Data dan Asset Registry awal.
 - [ ] Menentukan premis dan konsep inti serial.
 - [ ] Menentukan target penonton dan rentang usia.
 - [ ] Menentukan durasi dan format episode.
-- [ ] Menentukan bahasa dialog/narasi.
+- [x] Menetapkan kebijakan materi produksi bilingual Inggris dan Indonesia.
 
 ## Karakter Aslan
 - [ ] Memeriksa ulang foto referensi dan aset Aslan yang sudah ada.
 - [ ] Menetapkan model sheet final.
 - [ ] Menetapkan expression sheet final.
-- [ ] Menetapkan detail pakaian dan palet warna.
+- [ ] Memvalidasi detail jas hitam, sepatu, aksesori, dan palet warna terhadap referensi.
 - [ ] Memeriksa rig dan kontrol ekspresi.
 - [ ] Menyimpan tautan/lokasi aset master.
 
@@ -24,7 +26,7 @@ Status: [ ] Belum dikerjakan · [~] Sedang dikerjakan · [x] Selesai
 - [ ] Menetapkan karakter pendukung.
 - [ ] Menyusun panduan kontinuitas cerita.
 - [ ] Mengembangkan ide episode pertama.
-- [ ] Menulis naskah episode pertama.
+- [ ] Menulis naskah episode pertama dalam bahasa Inggris dan Indonesia.
 
 ## Pipeline produksi
 - [ ] Menetapkan versi Blender dan render engine.
@@ -39,4 +41,4 @@ Status: [ ] Belum dikerjakan · [~] Sedang dikerjakan · [x] Selesai
 - [ ] Menetapkan alur pemeriksaan sebelum publikasi.
 
 ## Catatan
-Jangan mengubah status menjadi selesai sebelum hasilnya benar-benar diperiksa. Tambahkan tanggal dan catatan singkat untuk keputusan penting.
+Jangan mengubah status menjadi selesai sebelum hasilnya benar-benar diperiksa. Tambahkan tanggal dan catatan singkat untuk keputusan penting. Status selesai pada fondasi hanya berarti aturan/dokumen telah diselaraskan; bukan berarti model 3D Aslan atau aset produksi sudah selesai.
