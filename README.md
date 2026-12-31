@@ -16,7 +16,7 @@ Aplikasi pembuat instruksi produksi untuk Claude tersedia di `tools/production-a
 - Keluaran prompt: English, Indonesia, atau bilingual.
 - Dapat menyalin prompt atau menyimpan sebagai berkas teks.
 - Versi awal berjalan di browser dan tidak memerlukan API key.
-- Aplikasi tidak mengirim prompt langsung ke Claude; pengguna menyalinnya secara manual.
+- Aplikasi tidak mengirim prompt langsung ke Claude; pengguna menyalinnya secara manual.\n- Memiliki pemilihan tahapan produksi: pre-production, modeling, retopology/UV, materials, rigging, animation, camera/lighting, rendering, dan quality control.\n- Prompt mengarahkan Claude bekerja satu tahap per giliran dengan checkpoint dan persetujuan sebelum melanjutkan.\n- Panduan tahap: `docs/PRODUCTION_STAGES.md`.
 
 ### Deploy dengan GitHub Pages
 1. Buka **Settings → Pages** pada repository.
