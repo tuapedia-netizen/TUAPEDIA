@@ -21,13 +21,13 @@
 <div class="two"><label>Karakter / Characters<input id="characters" value="Aslan" placeholder="Aslan, ..."></label><label>Lokasi / Location<input id="location" placeholder="Contoh: halaman rumah"></label></div>
 <label>Aksi dan ekspresi / Action & expression<textarea id="action" rows="3" placeholder="Gerakan, ekspresi, interaksi karakter..."></textarea></label>
 <label>Detail visual & properti / Visual details & props<textarea id="visual" rows="3" placeholder="Objek, pakaian, lingkungan, detail penting..."></textarea></label>
-<div class="two"><label>Durasi target / Target duration<input id="duration" placeholder="Contoh: 8 detik"></label><label>Versi Blender / Blender version<input id="blender" placeholder="Jika diketahui"></label></div>
+<div class="two"><label>Durasi target episode/shot / Target episode/shot duration<input id="duration" placeholder="Episode: 5–8 menit; shot: sesuai kebutuhan"></label><label>Versi Blender / Blender version<input id="blender" placeholder="Jika diketahui"></label></div>
 <label>Instruksi khusus / Special instructions<textarea id="notes" rows="3" placeholder="Batasan, referensi, hal yang tidak boleh diubah..."></textarea></label>
 <div class="form-actions"><button class="primary" type="submit">Generate production prompt <span>↗</span></button></div>
 </form>
 </section>
 <aside class="panel output-panel"><div class="panel-head"><div><span class="step">02 — OUTPUT</span><h2>Claude brief</h2></div><span class="live">● READY</span></div>
-<div class="language"><label for="language">Bahasa keluaran / Output language</label><select id="language"><option value="both">Bilingual — English + Indonesia</option><option value="en">English only</option><option value="id">Bahasa Indonesia saja</option></select></div>
+<div class="language"><label for="language">Bahasa keluaran / Output language</label><select id="language"><option value="both">Bilingual — English + Indonesia</option><option value="en">English only — working draft</option><option value="id">Bahasa Indonesia saja — draf kerja</option></select></div>
 <div class="output-empty" id="empty"><div class="spark">✳</div><h3>Prompt belum dibuat</h3><p>Lengkapi formulir, lalu tekan Generate untuk menyusun instruksi produksi.</p></div>
 <textarea id="output" class="output" aria-label="Generated Claude prompt" placeholder="Your generated prompt will appear here..." spellcheck="false"></textarea>
 <div class="output-actions"><button id="copy" class="primary" type="button" disabled>Copy prompt</button><button id="download" class="secondary" type="button" disabled>Save .txt</button></div>
