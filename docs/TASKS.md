@@ -37,6 +37,10 @@ Status: [ ] Belum dikerjakan · [~] Sedang dikerjakan · [x] Selesai
 - [ ] Membuat template scene dan struktur folder produksi.
 - [ ] Membuat storyboard dan animatic episode pertama.
 
+## Production Assistant
+- [x] Menyelaraskan pilihan bahasa: keluaran satu bahasa diberi label draf kerja; hasil yang disetujui tetap wajib bilingual.
+- [x] Memperjelas kolom durasi agar membedakan target episode 5–8 menit dari durasi shot.
+
 ## Publikasi
 - [ ] Menetapkan identitas kanal dan akun sosial.
 - [ ] Menetapkan format thumbnail dan metadata.
