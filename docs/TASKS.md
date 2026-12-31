@@ -9,7 +9,8 @@ Status: [ ] Belum dikerjakan · [~] Sedang dikerjakan · [x] Selesai
 - [x] Menetapkan pakaian final Aslan sebagai jas hitam dan menyelaraskan acuan dokumen.
 - [x] Membuat peta Master Data dan Asset Registry awal.
 - [~] Menyusun premis dan konsep inti serial — draft bilingual sudah dicatat di Project Bible; finalisasi masih menunggu pengembangan.
-- [ ] Menentukan target penonton dan rentang usia.
+- [x] Menetapkan tema dan nilai utama — gabungan pengetahuan umum/sains dengan pembelajaran kehidupan sehari-hari/nilai moral; nilai utama: berani mencoba dan peduli kepada orang lain.
+- [x] Menetapkan target penonton — semua kalangan/lintas usia, dengan penyampaian yang tetap mudah dipahami anak-anak.
 - [ ] Menentukan durasi dan format episode.
 - [x] Menetapkan kebijakan materi produksi bilingual Inggris dan Indonesia.
 
