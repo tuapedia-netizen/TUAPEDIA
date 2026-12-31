@@ -45,7 +45,7 @@ const stages={
  id:'QUALITY CONTROL & DELIVERY: periksa identitas karakter, gaya visual, geometri, deformasi rig, animation pops, intersection, flicker, noise, kontinuitas, sinkronisasi audio bila ada, penamaan file, backup, dan integritas ekspor. Laporkan masalah beserta tingkat prioritas dan langkah reproduksinya.'
  }
 };
-const taskStage={episode:'preproduction',story:'preproduction',character:'modeling',expression:'modeling',environment:'modeling',animation:'animation',lighting:'camera',render:'render',blender:'auto'};
+const taskStage={episode:'preproduction',story:'preproduction',character:'modeling',expression:'modeling',environment:'modeling',animation:'animation',lighting:'camera',render:'render',blender:'preproduction'};
 function val(id){return $(id).value.trim()||'Not specified / Belum ditentukan'}
 function selectedStage(){const s=$('stage').value;return s==='auto'?(taskStage[$('task').value]||'preproduction'):s}
 function build(lang){
