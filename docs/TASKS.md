@@ -11,7 +11,8 @@ Status: [ ] Belum dikerjakan · [~] Sedang dikerjakan · [x] Selesai
 - [~] Menyusun premis dan konsep inti serial — draft bilingual sudah dicatat di Project Bible; finalisasi masih menunggu pengembangan.
 - [x] Menetapkan tema dan nilai utama — gabungan pengetahuan umum/sains dengan pembelajaran kehidupan sehari-hari/nilai moral; nilai utama: berani mencoba dan peduli kepada orang lain.
 - [x] Menetapkan target penonton — semua kalangan/lintas usia, dengan penyampaian yang tetap mudah dipahami anak-anak.
-- [ ] Menentukan durasi dan format episode.
+- [x] Menetapkan target durasi episode — 5–8 menit per episode sebagai pedoman; durasi akhir dapat menyesuaikan kebutuhan cerita.
+- [ ] Menentukan format struktur episode.
 - [x] Menetapkan kebijakan materi produksi bilingual Inggris dan Indonesia.
 
 ## Karakter Aslan
