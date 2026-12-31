@@ -98,7 +98,7 @@ function build(lang){
 function generate(){
  const mode=$('language').value;let result='';
  if(mode==='both')result='========== ENGLISH VERSION ==========\n\n'+build('en')+'\n\n\n========== VERSI BAHASA INDONESIA ==========\n\n'+build('id');
- else result=(mode==='en'?'WORKING DRAFT — ENGLISH ONLY\\n\\n':mode==='id'?'DRAF KERJA — BAHASA INDONESIA SAJA\\n\\n':'')+build(mode);
+ else result=(mode==='en'?'WORKING DRAFT — ENGLISH ONLY\n\n':mode==='id'?'DRAF KERJA — BAHASA INDONESIA SAJA\n\n':'')+build(mode);
  $('output').value=result;$('output').classList.add('has-content');$('empty').style.display='none';$('copy').disabled=false;$('download').disabled=false;
 }
 $('briefForm').addEventListener('submit',e=>{e.preventDefault();generate()});
