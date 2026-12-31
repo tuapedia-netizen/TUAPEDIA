@@ -17,7 +17,8 @@ Status: [ ] Belum dikerjakan · [~] Sedang dikerjakan · [x] Selesai
 
 ## Audit dokumentasi karakter dan aset
 - [x] Memeriksa konsistensi Character Bible, Asset Registry, Project Bible, README, dan folder aset Aslan; tidak ditemukan konflik keputusan desain.
-- [ ] Memeriksa file model Blender, model sheet, dan expression sheet Aslan secara langsung; belum dapat diverifikasi dari isi repository saat ini.
+- [x] Memeriksa isi repository pada `assets/characters/aslan/`; hanya `README.md` yang ditemukan, tanpa file model atau aset produksi.
+- [ ] Memeriksa file model Blender, model sheet, expression sheet, tekstur, dan rig Aslan dari perangkat atau penyimpanan eksternal; belum diverifikasi.
 
 ## Karakter Aslan
 - [ ] Memeriksa ulang foto referensi dan aset Aslan yang sudah ada.
