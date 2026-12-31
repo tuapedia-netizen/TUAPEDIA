@@ -22,7 +22,7 @@ Status: [ ] Belum dikerjakan · [~] Sedang dikerjakan · [x] Selesai
 - [ ] Menyimpan tautan/lokasi aset master.
 
 ## Dunia dan cerita
-- [~] Menentukan dunia/lokasi utama — desa fiktif di Indonesia telah disepakati, dengan sungai, gunung, sawah, dan pasar kecil sebagai elemen wajib; nama desa, tata letak, arsitektur, dan detail lingkungan lainnya masih TBD.
+- [x] Menetapkan patokan dunia/lokasi utama — Desa Muara Dua adalah desa fiktif di Indonesia; sungai menjadi batas, gunung berada jauh di horizon, sawah dekat perkampungan, pasar kecil di jalan desa, rumah sederhana, dan jembatan kecil beton sebagai penanda desa. Lokasi episode tetap dapat berbeda sesuai kebutuhan cerita.
 - [ ] Menetapkan karakter pendukung.
 - [ ] Menyusun panduan kontinuitas cerita.
 - [ ] Mengembangkan ide episode pertama.
