@@ -8,7 +8,7 @@ Status: [ ] Belum dikerjakan · [~] Sedang dikerjakan · [x] Selesai
 - [x] Mencatat Aslan sebagai tokoh utama berusia 5 tahun.
 - [x] Menetapkan pakaian final Aslan sebagai jas hitam dan menyelaraskan acuan dokumen.
 - [x] Membuat peta Master Data dan Asset Registry awal.
-- [ ] Menentukan premis dan konsep inti serial.
+- [~] Menyusun premis dan konsep inti serial — draft bilingual sudah dicatat di Project Bible; finalisasi masih menunggu pengembangan.
 - [ ] Menentukan target penonton dan rentang usia.
 - [ ] Menentukan durasi dan format episode.
 - [x] Menetapkan kebijakan materi produksi bilingual Inggris dan Indonesia.
