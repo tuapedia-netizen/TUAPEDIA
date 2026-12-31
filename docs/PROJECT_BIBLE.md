@@ -25,7 +25,17 @@ Aslan adalah anak berusia 5 tahun. Identitas visualnya harus mengikuti foto refe
 - Jangan menyatakan aset sebagai final sebelum diperiksa dan disetujui.
 
 ## 6. Cerita dan dunia
-**Premis serial:** TBD  
+
+### Premis serial — Draft awal
+**Status:** Draft awal, dicatat berdasarkan persetujuan pemilik proyek; belum dikunci sebagai premis final.
+
+**Bahasa Indonesia:**
+TUAPEDIA mengikuti petualangan Aslan yang, melalui cara seorang anak kecil memandang dunia, mengajak penonton mempelajari hal-hal baru tanpa menggurui.
+
+**English:**
+TUAPEDIA follows Aslan's adventures as he invites viewers to discover and learn new things through a young child's perspective, without being preachy.
+
+### Keputusan cerita yang masih TBD
 **Dunia/lokasi utama:** TBD  
 **Tema dan nilai cerita:** TBD  
 **Target penonton:** TBD  
