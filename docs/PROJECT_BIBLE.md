@@ -82,8 +82,13 @@ TUAPEDIA ditujukan untuk semua kalangan dan dirancang agar dapat dinikmati linta
 **Target audience — English:**
 TUAPEDIA is intended for audiences of all ages. Its storytelling should be easy for children to understand while remaining engaging and meaningful for older viewers.
 
+### Durasi episode — Keputusan awal yang disetujui
+**Bahasa Indonesia:** Target durasi setiap episode adalah **5–8 menit**. Rentang ini menjadi pedoman perencanaan, bukan batas kaku; durasi akhir dapat disesuaikan dengan kebutuhan cerita agar alur tetap jelas dan tidak dipanjangkan secara tidak perlu.
+
+**English:** The target runtime for each episode is **5–8 minutes**. This range is a planning guideline rather than a strict limit; the final runtime may be adjusted to serve the story and keep the pacing clear and purposeful.
+
 ### Keputusan yang masih TBD
-**Durasi dan format episode:** TBD  
+**Format struktur episode:** TBD  
 **Bahasa dialog/narasi:** Inggris dan Indonesia (materi produksi wajib bilingual; detail format dialog per episode dapat ditetapkan pada tahap pengembangan).
 
 Bagian TBD harus diputuskan bersama pemilik proyek sebelum digunakan sebagai aturan produksi.
