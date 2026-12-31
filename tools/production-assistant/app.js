@@ -55,7 +55,7 @@ function build(lang){
  'PROJECT LOCK — NON-NEGOTIABLE',
  '• Visual standard: cinematic semi-realistic 3D animation across every character, prop, object, environment, material, and lighting setup. Do not drift into cartoon, toy-like, or exaggerated stylization.',
  '• Main character Aslan is 5 years old. Preserve the approved identity and proportions using the owner-provided reference images and the TUAPEDIA Character Bible. His approved outfit is a black suit. Do not use the outdated yellow-jacket description.',
- '• Every production deliverable must be prepared in both English and Indonesian. Keep the meaning consistent; do not omit either language from approved deliverables.',
+ '• Every approved production deliverable must be available in both English and Indonesian. A one-language output is only a WORKING DRAFT; prepare and check its counterpart before approval or publication.',
  '• Never invent or silently change approved facial features, hair, body proportions, clothing, colors, or identity traits. If a required reference is unavailable, ask before deciding.',
  '• Maintain continuity across shots and episodes. Treat the project repository documents as the source of truth. Flag contradictions instead of guessing.',
  'PRODUCTION BRIEF',
@@ -76,7 +76,7 @@ function build(lang){
  'ATURAN PROYEK — WAJIB DIPATUHI',
  '• Standar visual: cinematic semi-realistic 3D animation untuk seluruh karakter, properti, objek, lingkungan, material, dan pencahayaan. Jangan bergeser ke gaya kartun, mainan, atau stylized berlebihan.',
  '• Tokoh utama Aslan berusia 5 tahun. Pertahankan identitas dan proporsi yang telah disetujui berdasarkan foto referensi dari pemilik proyek dan Character Bible TUAPEDIA. Jas hitam merupakan pakaian final Aslan. Jangan gunakan acuan jaket kuning yang sudah usang.',
- '• Setiap hasil produksi wajib disiapkan dalam bahasa Inggris dan Indonesia. Pertahankan makna yang sama; jangan menghilangkan salah satu bahasa dari hasil yang disetujui.',
+ '• Setiap hasil produksi yang disetujui wajib tersedia dalam bahasa Inggris dan Indonesia. Keluaran satu bahasa hanya DRAF KERJA; siapkan dan periksa versi bahasa pasangannya sebelum persetujuan atau publikasi.',
  '• Jangan mengarang atau diam-diam mengubah fitur wajah, rambut, proporsi tubuh, pakaian, warna, atau ciri identitas yang telah disetujui. Jika referensi penting tidak tersedia, tanyakan sebelum mengambil keputusan.',
  '• Jaga kontinuitas antar-shot dan episode. Gunakan dokumen repository sebagai sumber acuan utama. Tandai pertentangan informasi, jangan menebak.',
  'BRIEF PRODUKSI',
@@ -98,7 +98,7 @@ function build(lang){
 function generate(){
  const mode=$('language').value;let result='';
  if(mode==='both')result='========== ENGLISH VERSION ==========\n\n'+build('en')+'\n\n\n========== VERSI BAHASA INDONESIA ==========\n\n'+build('id');
- else result=build(mode);
+ else result=(mode==='en'?'WORKING DRAFT — ENGLISH ONLY\\n\\n':mode==='id'?'DRAF KERJA — BAHASA INDONESIA SAJA\\n\\n':'')+build(mode);
  $('output').value=result;$('output').classList.add('has-content');$('empty').style.display='none';$('copy').disabled=false;$('download').disabled=false;
 }
 $('briefForm').addEventListener('submit',e=>{e.preventDefault();generate()});
