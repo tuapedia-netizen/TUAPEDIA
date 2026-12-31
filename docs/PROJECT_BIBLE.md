@@ -12,10 +12,10 @@
 Mengembangkan serial animasi 3D dengan identitas visual dan karakter yang konsisten dari episode ke episode.
 
 ## 3. Standar visual
-Semua karakter, properti, objek, lingkungan, dan pencahayaan mengikuti gaya **cinematic semi-realistic 3D animation**. Aset bergaya kartun/stylized yang dibuat sebelumnya diperlakukan sebagai draft sampai diselaraskan dan disetujui berdasarkan standar ini.
+Semua karakter, properti, objek, lingkungan, material, dan pencahayaan mengikuti gaya **cinematic semi-realistic 3D animation**. Aset bergaya kartun/stylized yang dibuat sebelumnya diperlakukan sebagai draft sampai diselaraskan dan disetujui berdasarkan standar ini.
 
 ## 4. Tokoh utama
-Aslan adalah anak berusia 5 tahun. Identitas visualnya harus mengikuti foto referensi yang diberikan pemilik proyek. Jaket kuning merupakan ciri pakaian yang telah ditetapkan. Detail anatomi, wajah, rambut, bahan pakaian, warna, dan proporsi final harus mengikuti referensi/aset final yang disetujui, bukan asumsi baru.
+Aslan adalah anak berusia 5 tahun. Identitas visualnya harus mengikuti foto referensi yang diberikan pemilik proyek. **Pakaian final Aslan adalah jas hitam.** Detail anatomi, wajah, rambut, bahan pakaian, warna, dan proporsi final harus mengikuti referensi/aset final yang disetujui, bukan asumsi baru. Untuk rincian desain karakter, gunakan [Character Bible](CHARACTER_BIBLE.md).
 
 ## 5. Prinsip kesinambungan
 - Pertahankan identitas wajah, proporsi, rambut, pakaian, dan ciri khas karakter.
@@ -30,7 +30,7 @@ Aslan adalah anak berusia 5 tahun. Identitas visualnya harus mengikuti foto refe
 **Tema dan nilai cerita:** TBD  
 **Target penonton:** TBD  
 **Durasi episode:** TBD  
-**Bahasa dialog/narasi:** TBD
+**Bahasa dialog/narasi:** Inggris dan Indonesia (materi produksi wajib bilingual; detail format dialog per episode dapat ditetapkan pada tahap pengembangan).
 
 Bagian TBD harus diputuskan bersama pemilik proyek sebelum digunakan sebagai aturan produksi.
 
@@ -40,5 +40,5 @@ Bagian TBD harus diputuskan bersama pemilik proyek sebelum digunakan sebagai atu
 - **Penyimpanan aset terpisah:** file .blend besar, tekstur, cache, audio master, dan hasil render.
 - **ChatGPT dan Claude:** membantu pengembangan cerita, dokumentasi, pemecahan masalah teknis, serta alur kerja. Dokumen di repository menjadi acuan bersama; percakapan masing-masing layanan tidak otomatis tersinkron.
 
-## 8. Keputusan yang belum dibuat
-Lihat [Tasks](TASKS.md) untuk daftar keputusan dan pekerjaan berikutnya.
+## 8. Dokumen dan keputusan
+Lihat [Master Data Index](MASTER_DATA_INDEX.md) untuk peta acuan. Lihat [Tasks](TASKS.md) untuk daftar keputusan dan pekerjaan berikutnya.
