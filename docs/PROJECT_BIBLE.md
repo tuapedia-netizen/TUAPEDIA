@@ -60,10 +60,30 @@ TUAPEDIA's main setting is **Desa Muara Dua**, a fictional village in Indonesia.
 
 Desa Muara Dua is the main setting and continuity reference for the world. Individual episodes may use other locations when the story calls for them; episodes do not have to take place in this village. These guidelines do not restrict the creation of new locations for future episodes.
 
-### Keputusan cerita yang masih TBD
-**Tema dan nilai cerita:** TBD  
-**Target penonton:** TBD  
-**Durasi episode:** TBD  
+### Tema, nilai, dan target penonton — Keputusan yang disetujui
+
+**Tema utama — Bahasa Indonesia:**
+TUAPEDIA menggabungkan pengetahuan umum dan sains dengan pembelajaran dari kehidupan sehari-hari serta nilai-nilai moral.
+
+**Main themes — English:**
+TUAPEDIA combines general knowledge and science with lessons from everyday life and moral values.
+
+**Nilai utama — Bahasa Indonesia:**
+- Berani mencoba dan belajar dari proses.
+- Peduli terhadap orang lain.
+
+**Core values — English:**
+- Having the courage to try and learn through the process.
+- Caring about other people.
+
+**Target penonton — Bahasa Indonesia:**
+TUAPEDIA ditujukan untuk semua kalangan dan dirancang agar dapat dinikmati lintas usia. Penyampaian harus mudah dipahami anak-anak, tetapi tetap menarik dan memiliki makna bagi penonton yang lebih dewasa.
+
+**Target audience — English:**
+TUAPEDIA is intended for audiences of all ages. Its storytelling should be easy for children to understand while remaining engaging and meaningful for older viewers.
+
+### Keputusan yang masih TBD
+**Durasi dan format episode:** TBD  
 **Bahasa dialog/narasi:** Inggris dan Indonesia (materi produksi wajib bilingual; detail format dialog per episode dapat ditetapkan pada tahap pengembangan).
 
 Bagian TBD harus diputuskan bersama pemilik proyek sebelum digunakan sebagai aturan produksi.
